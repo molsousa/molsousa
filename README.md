@@ -41,11 +41,10 @@ Meus repositórios são, em sua maioria, projetos acadêmicos e experimentos pes
   
 - **Áreas de interesse:**  
   - Algoritmos e Estruturas de Dados.
-  - Visão Computacional.
   - Engenharia de Software.
-  - Teoria da Computação.
+  - Manutenção Evolutiva de Software.
   - Sistemas Operacionais.
-  - História.
+  - Visão Computacional.
 
 ## Outros links
 
